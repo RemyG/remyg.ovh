@@ -8,17 +8,14 @@ sitemap:
   changefreq: monthly
 ---
 
-<div id="hcard-remy-gardette" class="vcard h-card flex-container">
-  <div class="flex-child">
-  <img style="float:left; margin-right:4px" src="{{ site.cdn_url }}/profile-cropped.jpg" alt="photo of " class="photo u-photo author-picture"/>
-  </div>
-  <div class="flex-child">
-  <section id="about-me">
+<div id="hcard-remy-gardette" class="vcard h-card about">
+<img style="float:right; margin-right:0" src="/assets/img//profile-square.png" alt="photo of " class="about-photo photo u-photo author-picture"/>
   <h2>Who am I?</h2>
-  <p>Hi, I'm Rémy. I'm a French <strong>Software Engineer</strong>, currently living near Clermont-Ferrand, France.</p>
-  <p>Since I started my career in 2009, I have worked on a wide range of projects and industries, and have specialized in <strong>Java</strong> backend and <strong>microservices</strong> development. I have also assumed other roles such as Technical Lead and Scrum Master.</p>
-  </section>
-  <section id="contact-me">
+  
+
+  <p>Hi, I'm Rémy, a French <strong>software engineer</strong> living near Clermont-Ferrand, France.</p>
+  <p>Since starting my career in 2009, I've worked on a wide range of projects across various industries, specializing in <strong>Java</strong> backend and <strong>microservices</strong> development. I've also taken on other roles, such as Technical Lead and Scrum Master.</p>
+  <p>On this blog, I mostly write about software and computer infrastructure: self-hosting, Linux, containers and whatever I've been tinkering with lately, from Raspberry Pi clusters to temperature sensors. I also care about privacy and the open web, which shows up in some of my posts. When I'm not at a keyboard, you'll probably find me on my bike.</p>
   <h2>Where to find me?</h2>
   <ul>
     <li>Here: <a class="url fn u-url" href="{{ site.url }}" rel="me">{{ site.url }}</a></li>
@@ -32,12 +29,8 @@ sitemap:
     <li>Signal: @RemyGardette.48</li>
     <li>Telegram: @RemyGardette</li>
   </ul>
- </section>
- <section id="want-to-help">
  <h2>Want to help?</h2>
 <a href='https://ko-fi.com/H2H8VHJI' target='_blank'>
-  <img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' class="no-align"/>
+  <img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi6.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' class="no-align"/>
 </a>
-</section>
-</div>
 </div>
