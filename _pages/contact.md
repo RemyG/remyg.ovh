@@ -3,9 +3,6 @@ layout: rg-page
 title: Contact
 sidebar_link: false
 permalink: "/contact/"
-sitemap:
-  lastmod: 2018-09-19
-  changefreq: monthly
 ---
 
 If you have any comment, suggestion, or just want to get in touch, don't hesitate to send me an email at <contact@remyg.fr>.

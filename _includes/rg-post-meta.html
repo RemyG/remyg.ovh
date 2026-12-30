@@ -1,7 +1,7 @@
 <div class="post-meta">
   <time class="dt-published post-date" datetime="{{ include.post.date | date: '%Y-%m-%d %H:%M:%S' }}">{{ include.post.date | date_to_string }},</time>
-  {% if include.post.update-date %}
-  <time class="dt-updated post-date" datetime="{{ include.post.update-date | date: '%Y-%m-%d %H:%M:%S' }}"><i>updated on {{ include.post.update-date | date_to_string }}</i>,</time>
+  {% if include.post.last_modified_at %}
+  <time class="dt-updated post-date" datetime="{{ include.post.last_modified_at | date: '%Y-%m-%d %H:%M:%S' }}"><i>updated on {{ include.post.last_modified_at | date_to_string }}</i>,</time>
   {% endif %}
   by <a class="post-author p-author h-card" href="{{ site.url }}">{{ site.nickname }}</a>
   <span class="post-categories">

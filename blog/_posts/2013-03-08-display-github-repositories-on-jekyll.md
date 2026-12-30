@@ -2,7 +2,7 @@
 layout: rg-post
 title: Display GitHub repositories on Jekyll
 date: 2013-03-08T18:00:35+00:00
-update-date: 2017-09-14T18:00:00+00:00
+last_modified_at: 2017-09-14T18:00:00+00:00
 author: RemyG
 categories:
   - Development

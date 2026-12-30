@@ -2,7 +2,7 @@
 layout: rg-post
 title: Update your Nikon DSLR firmware on Ubuntu
 date: 2015-12-28T10:50:46+00:00
-update-date: 2019-03-01T20:00:00+00:00
+last_modified_at: 2019-03-01T20:00:00+00:00
 author: RemyG
 categories:
   - Photography

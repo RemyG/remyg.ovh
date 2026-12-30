@@ -3,9 +3,6 @@ layout: rg-project-page
 title: RSS Reader
 sidebar_link: false
 permalink: "/projects/rss-reader"
-sitemap:
-  lastmod: 2018-09-27
-  changefreq: monthly
 ---
 
 RSSReader has been created to be an open-source, self-hosted alternative to traditional RSS aggregators and readers like Google Reader, Netvibes or Feedly.

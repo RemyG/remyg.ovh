@@ -4,9 +4,6 @@ title: Projects
 sidebar_link: false
 permalink: "/projects/"
 css: [fontawesome]
-sitemap:
-  lastmod: 2018-12-14
-  changefreq: monthly
 ---
 
 <div id="projects">

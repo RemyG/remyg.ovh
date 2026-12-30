@@ -4,9 +4,6 @@ title: Resume
 sidebar_link: true
 permalink: "/resume/"
 aria_url: "/resume/"
-sitemap:
-  lastmod: 2022-02-25
-  changefreq: monthly
 ---
 
 [<span class="icon">{% include svg/flags/fr.svg %}</span> Lire en français](/cv)

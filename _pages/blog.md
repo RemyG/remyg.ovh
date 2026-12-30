@@ -4,9 +4,6 @@ title: Posts
 permalink: "/blog/"
 redirect_from:
   - /archive/
-sitemap:
-  lastmod: 2018-09-19
-  changefreq: monthly
 ---
 
 {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}

@@ -3,9 +3,6 @@ layout: rg-page
 title: About Me
 sidebar_link: false
 permalink: "/about/"
-sitemap:
-  lastmod: 2018-09-19
-  changefreq: monthly
 ---
 
 <div id="hcard-remy-gardette" class="vcard h-card about">

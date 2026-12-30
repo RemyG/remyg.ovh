@@ -3,9 +3,6 @@ layout: rg-project-page
 title: Comics Calendar
 sidebar_link: false
 permalink: "/projects/comics-calendar"
-sitemap:
-  lastmod: 2018-09-27
-  changefreq: monthly
 ---
 
 ComicsCalendar is a calendar interface for new comic books issues retrieved from ComicVine.
