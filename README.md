@@ -8,6 +8,7 @@ With Docker and Docker Compose installed:
 
 ```sh
 make build  # install locked dependencies and build production output into public/
+make test   # build and run regression checks
 make serve  # install dependencies and serve drafts at http://localhost:4000
 make logs   # follow container logs
 make clean  # stop containers and remove the Docker gem cache
@@ -28,6 +29,7 @@ With Ruby 3.4 and Bundler installed:
 ```sh
 bundle install
 bundle exec jekyll build
+bundle exec ruby test/site_test.rb
 bundle exec jekyll serve --drafts
 ```
 

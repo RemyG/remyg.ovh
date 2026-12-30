@@ -2,7 +2,7 @@
 #        Main targets
 # -----------------------------------------------------------------
 
-.PHONY: help bundle build serve logs clean html
+.PHONY: help bundle build test serve logs clean html
 
 ## Show this help
 help:
@@ -15,6 +15,10 @@ bundle:
 ## Run Jekyll build
 build: bundle
 	docker compose run --rm build
+
+## Build and run regression checks
+test: build
+	docker compose run --rm build bundle exec ruby test/site_test.rb /tmp/jekyll-output
 
 ## Serve Jekyll
 serve: bundle

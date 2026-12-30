@@ -17,6 +17,8 @@ test:
   stage: test
   script:
   - bundle exec jekyll build -d ./public
+  - bundle exec ruby test/site_test.rb ./public
+  - bundle exec htmlproofer ./public --checks "Links,Images,Scripts,Favicon" --assume-extension .html --disable-external --no-enforce-https
   - bundle exec htmlproofer ./public --only-4xx --checks "Links,Images,Scripts,Favicon" --assume-extension .html 2>&1 | tee htmlproofer-report.txt || true
   artifacts:
     paths:

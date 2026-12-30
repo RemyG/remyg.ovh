@@ -105,6 +105,7 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - public/
+  - test/
   - Dockerfile
   - docker-compose.yml
   - Makefile
