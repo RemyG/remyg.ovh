@@ -1,14 +1,14 @@
 <div id="sidebar">
   <header>
-    <{% if page.layout == "index" %}h1{% else %}div{% endif %} class="site-title">
+    <{% if page.layout=="index" %}h1{% else %}div{% endif %} class="site-title">
       <a href="{{ site.baseurl }}/">
         {% unless page.url == "/" %}
-          <span class="back-arrow icon">{% include svg/back-arrow.svg %}</span>
+        <span class="back-arrow icon">{% include svg/back-arrow.svg %}</span>
         {% endunless %}
-        <img src="/assets/img/profile-square.png" id="author-picture" alt="Author picture" />
+        <img src="/assets/img/profile-120.webp" id="author-picture" alt="Author picture" />
         <div class="site-name">{{ site.title }}</div>
       </a>
-    </{% if page.layout == "index" %}h1{% else %}div{% endif %}>
+    </{% if page.layout=="index" %}h1{% else %}div{% endif %}>
     <div class="tagline">
       <ul>
         <li>Software Engineer</li>
