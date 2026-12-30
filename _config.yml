@@ -50,18 +50,9 @@ comments:
 disqus:
   shortname: blog-remyg
 
-pagination:
-  enabled: true
-  debug: true
-  collection: 'posts'
-  per_page: 5
-  sort_reverse: true
-
-
 plugins:
   - jekyll-feed
   - jekyll-gist
-  - jekyll-paginate-v2
   - jekyll-sitemap
   - jekyll-redirect-from
 
