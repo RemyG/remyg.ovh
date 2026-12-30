@@ -105,6 +105,18 @@ class SiteTest < Minitest::Test
     assert_equal "http://www.w3.org/2005/Atom", feed.root.namespace.href
   end
 
+  def test_embedded_resources_use_https_and_iframes_have_titles
+    Dir.glob(File.join(OUTPUT, "**", "*.html")).each do |path|
+      document = Nokogiri::HTML(File.read(path))
+      document.css("iframe").each do |frame|
+        refute_empty frame["title"].to_s.strip, "Untitled iframe in #{path}"
+      end
+      document.css("iframe[src], img[src], script[src]").each do |element|
+        refute_match %r{\Ahttp:}i, element["src"].strip, "Insecure #{element.name} in #{path}"
+      end
+    end
+  end
+
   def test_development_files_are_not_published
     %w[Dockerfile docker-compose.yml Makefile README.md test].each do |path|
       refute File.exist?(output_file(path)), "#{path} should not be published"

@@ -14,6 +14,6 @@ Thank you to [La Quadrature du Net](http://www.laquadrature.net/en/) for making 
 
 <!--more-->
 
-<iframe src="http://mediakit.laquadrature.net/embed/1302?size=medium&onlyvideo" style="width:640px; height:360px; border: 0; overflow: hidden" scrolling="no" frameborder="0"></iframe>
+<iframe title="Reclaim Our Privacy by La Quadrature du Net" src="https://video.lqdn.fr/videos/embed/x6hbq1zthbEGNjjctLn5ZX" width="640" height="360" allowfullscreen></iframe>
 
-*Source: [La Quadrature du Net - Reclaim Our Privacy](http://www.laquadrature.net/en/video-reclaim-our-privacy)*
+*Source: [La Quadrature du Net - Reclaim Our Privacy](https://video.lqdn.fr/w/x6hbq1zthbEGNjjctLn5ZX)*
