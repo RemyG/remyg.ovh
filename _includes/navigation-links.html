@@ -1,0 +1,11 @@
+{% if site.sidebar_home_link %}
+<a class="home-link" {% if page.url=='/' or page.url=='/index.html' %}aria-current="page" {% endif %}
+  href="{{ '/' | relative_url }}">Home</a>
+{% endif %}
+
+<a class="page-link" {% if page.url=='/blog/' %}aria-current="page" {% endif %}
+  href="{{ '/blog/' | relative_url }}">All posts</a>
+
+{% include page-links.html %}
+
+{% include custom-nav-links.html %}
