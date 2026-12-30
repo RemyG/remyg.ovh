@@ -55,6 +55,14 @@ plugins:
   - jekyll-gist
   - jekyll-sitemap
   - jekyll-redirect-from
+  - jekyll-archives
+
+jekyll-archives:
+  enabled:
+    - categories
+  layout: rg-category
+  permalinks:
+    category: '/category/:name/'
 
 sidebar_home_link:  true
 sidebar_link: true

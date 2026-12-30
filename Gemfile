@@ -13,6 +13,7 @@ group :jekyll_plugins do
    gem 'jekyll-sitemap', '~> 1.4'
    gem 'html-proofer', '~> 5.0', '>= 5.0.7'
    gem 'jekyll-redirect-from'
+   gem 'jekyll-archives'
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
