@@ -35,3 +35,7 @@ bundle exec jekyll serve --drafts
 
 Local builds use `_site/`; restart the server after changing `_config.yml`.
 Jekyll uses the Paris timezone to keep date-based post URLs consistent.
+
+GitLab CI builds with the committed lockfile, runs regression and internal-link
+checks, and retains the generated site and nonblocking external-link report as
+job artifacts.
