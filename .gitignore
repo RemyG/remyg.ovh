@@ -2,3 +2,5 @@
 Gemfile.lock
 vendor/
 _site/**
+html-validation-report.txt
+htmlproofer-report.txt
