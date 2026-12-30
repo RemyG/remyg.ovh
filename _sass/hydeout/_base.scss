@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 // Body resets
 //
 // Update the foundational and global aspects of the page.
@@ -105,4 +107,9 @@ button, input[type="submit"] {
     color: white;
     box-shadow: $default-box-shadow;
   }
+}
+
+.emoji {
+  display: initial;
+  margin: initial;
 }

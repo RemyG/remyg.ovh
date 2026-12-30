@@ -3,7 +3,7 @@ source "https://rubygems.org"
 gem 'jekyll', '~> 4.3', '>= 4.3.2'
 
 # Theme
-gem 'jekyll-theme-hydeout', '~> 4.2'
+gem 'jekyll-theme-hydeout', '~> 5.0.2'
 
 # Plugins
 group :jekyll_plugins do
@@ -23,3 +23,5 @@ gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 gem 'thor'
 gem 'stringex'
 gem "webrick", "~> 1.9"
+gem 'csv'
+gem 'base64'
