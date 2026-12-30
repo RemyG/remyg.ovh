@@ -7,6 +7,7 @@ category: System
 tags: 
   - SSH
   - Git
+excerpt: "How to setup multiple SSH keys on a computer"
 ---
 
 **Updated** - Added a third solution, on a repository basis.
