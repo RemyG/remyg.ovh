@@ -1,6 +1,7 @@
 ---
 layout: rg-page
 title: CV
+lang: fr
 sidebar_link: false
 permalink: "/cv/"
 aria_url: "/resume/"
