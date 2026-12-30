@@ -1,15 +1,17 @@
 ---
+layout: rg-post
 title: Amazon Music and Ubuntu
 date: 2013-01-03T18:10:47+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - Amazon
   - Google
   - mp3
   - Music
   - Ubuntu
+excerpt: "Why downloading an album from Amazon Music on Ubuntu proved much harder than expected."
 ---
 
 A few days ago, I've bought an album on Amazon Music ([Ramones - Essential](http://www.amazon.co.uk/Essential/dp/B007FBL3C6/ref=sr_1_2?ie=UTF8&amp;qid=1357229462&amp;sr=8-2)), because I had some promotional credit from some previous purchases. The album is available in mp3 format, which is completely fine with me, the quality is usually good enough for me.

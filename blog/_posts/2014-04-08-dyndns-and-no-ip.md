@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: DynDNS and No-IP
 date: 2014-04-08T18:00:33+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - DynDNS
   - No-IP
+excerpt: "Switching from DynDNS to No-IP to keep a home server reachable with a dynamic IP address."
 ---
 
 For a few years now, I've been using a [DynDNS](http://dyn.com/dns/) free account to access my personal server (at home), even though I have a dynamic IP address. This means that I've had a URL that would always point to my server, even when my IP would change.

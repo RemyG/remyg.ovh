@@ -2,12 +2,11 @@
 layout: rg-post
 title: "Using multiple SSH keys concurrently"
 update-date: 2023-08-22T12:00:0+02:00
-avatar:
 category: System
-tags: 
+tags:
   - SSH
   - Git
-excerpt: "How to setup multiple SSH keys on a computer"
+excerpt: "Choosing between multiple SSH keys for Git using host, directory or repository configuration."
 ---
 
 **Updated** - Added a third solution, on a repository basis.

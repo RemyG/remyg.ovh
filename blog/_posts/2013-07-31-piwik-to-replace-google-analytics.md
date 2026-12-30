@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: Piwik to replace Google Analytics
 date: 2013-07-31T18:00:41+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - Analytics
   - Piwik
+excerpt: "Replacing Google Analytics with Piwik to keep website analytics on my own server."
 ---
 
 Since the PRISM "scandal" (yes, everybody already knew that the USA have been spying on us at least since 2001), we see lots of open-source solutions emerging to replace the "old" proprietary (and potentially a bit too curious) web-applications. A good example is [DuckDuckGo](https://duckduckgo.com/‎), an anonymous Internet search engine that has seen its traffic exploding after the revelations (1.5 million queries / day on 01/01/2013, almost 3.5 millions queries / day today). You can see the evolution of the traffic [on their website](https://duckduckgo.com/traffic.html).

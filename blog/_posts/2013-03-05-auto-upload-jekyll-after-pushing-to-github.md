@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Auto-upload Jekyll after pushing to GitHub
 date: 2013-03-05T18:00:10+00:00
 author: RemyG
-layout: rg-post
-categories: System
+categories:
+  - System
 tags:
   - FTP
   - GitHub
   - Jekyll
+excerpt: "Automating deployment of a Jekyll site with a GitHub webhook, a home server and FTP."
 ---
 
 My Jekyll site is hosted on a shared web hosting service, provided by OVH. It's the most basic service, which consists of a PHP server, a MySql database, and that's about it. The only way to change the files on the server is to access it via FTP, as there is no SSH connection available.

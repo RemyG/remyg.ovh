@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: Sending temperature data from an ESP8266 to MQTT
 date: 2018-05-13T10:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - IoT
   - domotics
   - MQTT
 description: Collect and send IoT data from an ESP8266 board over MQTT.
+excerpt: "Sending temperature readings from an ESP8266 and DS18B20 sensor to an MQTT server over Wi-Fi."
 ---
 
 Following my previous article, I'll explain how to send the temperature data captured by a sensor connected to an ESP8266 to an MQTT server via WiFi, so it can be stored in an InfluxDB database, displayed as a graph, used on your [home assistant](https://www.home-assistant.io/) installation,...

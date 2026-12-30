@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Use Flattr with WordPress 3.5.1
 date: 2013-03-05T18:00:10+00:00
 author: RemyG
-layout: rg-post
-categories: Web
+categories:
+  - Web
 tags:
   - Flattr
   - PHP
-  - Wordpress
+  - WordPress
+excerpt: "Adding a Flattr button to a WordPress theme when the existing plugin does not work."
 deprecated: true
 ---
 

@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: Include PropelORM in a PHP project
 date: 2013-07-24T18:00:06+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - PHP
   - PropelORM
+excerpt: "Adding PropelORM to an existing PHP project, from installation and schema setup to code generation."
 deprecated: true
 ---
 

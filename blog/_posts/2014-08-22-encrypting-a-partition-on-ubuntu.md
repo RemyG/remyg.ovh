@@ -1,9 +1,10 @@
 ---
+layout: rg-post
 title: Encrypting a partition on Ubuntu
 date: 2014-08-22T10:00:19+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - backup
   - storage
@@ -11,6 +12,8 @@ tags:
   - dm-crypt
   - encryption
   - Ubuntu
+  - Linux
+excerpt: "Creating, unlocking and mounting an encrypted partition on Ubuntu with cryptsetup and LUKS."
 ---
 
 I've decided to implement a better back-up strategy for all my important data.

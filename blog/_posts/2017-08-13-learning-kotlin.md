@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Learning Kotlin
 date: 2017-08-13T12:46:29+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - eclipse
   - intellij
   - Kotlin
+excerpt: "Getting started with Kotlin through documentation, Koans exercises and Spring Boot tutorials."
 ---
 
 Kotlin is, as described on [the official website](https://kotlinlang.org/), a

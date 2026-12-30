@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: 'Copying is not theft &#8211; Nina Paley'
 date: 2014-01-14T13:00:26+00:00
 author: RemyG
-layout: rg-post
-categories: Copyright
+categories:
+  - Copyright
 tags:
   - Aaron Swartz
   - Nina Paley
   - copyright
+excerpt: "Sharing Nina Paley's Copying Is Not Theft in memory of Aaron Swartz."
 ---
 
 1 year after the death of Aaron Swartz, here is a nice reminder:

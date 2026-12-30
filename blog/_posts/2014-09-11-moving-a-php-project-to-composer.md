@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Moving a PHP project to Composer
 date: 2014-09-11T17:00:07+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - Composer
   - PHP
   - PropelORM
+excerpt: "Moving a PHP project to Composer for dependency management, using PropelORM as an example."
 ---
 
 A few months ago, I've discovered [Composer][composer], which is a dependency manager for PHP (you can compare it to Maven, for Java). With Composer, you can simply checkout the main project, and install the dependencies.

@@ -1,9 +1,10 @@
 ---
+layout: rg-post
 title: Python scripting
 date: 2012-06-28T08:00:07+00:00
 author: RemyG
-layout: rg-post
-categories: Project
+categories:
+  - Project
 tags:
   - GitHub
   - LinkedIn
@@ -12,7 +13,8 @@ tags:
   - PythonScripts
   - requests
   - scraping
-  - script
+  - scripts
+excerpt: "A Python script that extracts a LinkedIn profile into XML for use on a personal website."
 ---
 
 I started recently to look into Python development. I wanted to learn something new, and it was the logical choice.

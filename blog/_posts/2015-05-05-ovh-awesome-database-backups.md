@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: OVH awesome database backups
 date: 2015-05-05T06:00:46+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - backup
   - database
   - OVH
   - SSH
+excerpt: "Recovering an OVH-hosted database from a provider backup after accidentally recreating its tables."
 ---
 
 Yesterday, I made a huge mistake while testing a new version of my RSS syndication application: I ran the installation script, which has the effect of (re)creating all the tables used by the application.

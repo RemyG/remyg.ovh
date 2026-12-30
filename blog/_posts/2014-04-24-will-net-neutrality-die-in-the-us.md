@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: Will Net Neutrality die in the US?
 date: 2014-04-24T13:30:21+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - FCC
   - Net Neutrality
+excerpt: "Thoughts on proposed FCC rules and their implications for net neutrality."
 ---
 
 Yesterday, on BoingBoing: [FCC planning new Internet rules that will gut Net Neutrality. Get ready to pay more for the stuff you love online.](http://boingboing.net/2014/04/23/fcc-planning-new-internet-rule.html).

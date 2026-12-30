@@ -1,12 +1,18 @@
 ---
 layout: rg-post
 title: "RGResponsive"
-tagline: "A responsive Wordpress theme"
 date: 2013-01-23 18:00
-comments: false
-tags: [PHP, HTML, CSS, Wordpress] 
-categories: [Web]
+categories:
+  - Web
+tags:
+  - PHP
+  - HTML
+  - CSS
+  - WordPress
+excerpt: "Introducing RGResponsive, a responsive WordPress theme I created for my blog."
+tagline: "A responsive Wordpress theme"
 deprecated: true
+comments: false
 ---
 
 I've decided to create my own Wordpress theme, RGResponsive.

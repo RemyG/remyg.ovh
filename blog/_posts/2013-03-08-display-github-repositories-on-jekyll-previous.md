@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: Display GitHub repositories on Jekyll
-permalink: /blog/2013/03/08/display-github-repositories-on-jekyll-previous/
 date: 2013-03-08T18:00:35+00:00
 author: RemyG
-layout: rg-post
-categories: Development
-hidden: true
+categories:
+  - Development
 tags:
   - GitHub
   - Jekyll
+excerpt: "An earlier approach to displaying recent GitHub repositories on a Jekyll site with jQuery."
+permalink: /blog/2013/03/08/display-github-repositories-on-jekyll-previous/
+hidden: true
 ---
 
 Updated: new version [here](/blog/2013/03/08/display-github-repositories-on-jekyll/)

@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: 'Custom PHP Scripts - LinkedIn Resume'
 date: 2012-12-27T18:00:39+00:00
 author: RemyG
-layout: rg-post
-categories: Project
+categories:
+  - Project
 tags:
   - PHP
   - scripts
   - Webscraping
+excerpt: "A PHP script that extracts LinkedIn resume data into XML for reuse across websites."
 deprecated: true
 ---
 

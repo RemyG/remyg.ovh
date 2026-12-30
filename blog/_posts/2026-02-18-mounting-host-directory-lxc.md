@@ -4,9 +4,8 @@ title: "Mounting a host directory in a Proxmox LXC"
 category: "Ops"
 tags:
   - Homelab
-  - Note
   - Proxmox
-excerpt: "How to mount a host directory in a Proxmox LXC"
+excerpt: "Sharing a host directory with a Proxmox LXC container using a bind mount."
 info: "Homelab note"
 ---
 

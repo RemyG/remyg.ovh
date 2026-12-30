@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Deploying Jekyll with GitLabCI
 date: 2019-02-27T10:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - Jekyll
-  - GitLabCI
+  - GitLab CI
 description: Automated deployment of a Jekyll website, using a GitLabCI pipeline.
+excerpt: "Building, checking and deploying a Jekyll site with a GitLab CI pipeline."
 ---
 
 My blog is based on [Jekyll][jekyll], a static website generator. This means that the pages need to be generated before they're deployed. Until recently, I used to build the content locally using a [Jekyll Docker image][jekyll-image], commit and push the generated content to my [GitHub repo][github-repo], SSH to my web server, and pull the changes from the repo.

@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: Update your Nikon DSLR firmware on Ubuntu
 date: 2015-12-28T10:50:46+00:00
 update-date: 2019-03-01T20:00:00+00:00
 author: RemyG
-layout: rg-post
-categories: Photography
+categories:
+  - Photography
 tags:
   - Nikon
   - D750
   - Linux
+excerpt: "Updating Nikon D750 firmware from Ubuntu by extracting the Windows download onto an SD card."
 ---
 
 I've just invested in a new DSLR, a Nikon D750. One of the first things I do after unboxing it, is to update its firmware to the latest version, to have the latest functionalities and fixes.

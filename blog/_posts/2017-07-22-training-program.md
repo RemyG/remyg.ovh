@@ -1,8 +1,8 @@
 ---
+layout: rg-post
 title: Training program
 date: 2017-07-22T23:31:25+00:00
 author: RemyG
-layout: rg-post
 categories:
   - Development
   - Ops
@@ -12,7 +12,7 @@ tags:
   - NoSQL
   - Docker
   - Angular
-
+excerpt: "A learning plan covering Kotlin, Spring, NoSQL, Docker and Angular."
 ---
 For the last 3 years, I've been working as a technical team leader for IBM Client Innovation Center.
 

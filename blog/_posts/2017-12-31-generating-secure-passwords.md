@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: Generating secure passwords
 date: 2017-12-31T10:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - Python
   - password
   - Diceware
 description: Use the Diceware method to generate much more secured and easy to remember passwords / passphrases.
+excerpt: "Generating memorable random passphrases with the Diceware method and a Python script."
 ---
 
 I've recently ordered and received a [YubiKey Neo](https://www.yubico.com/), which is a security key that can be used for two-factor authentication. This has motivated me to step up my security with stronger passwords.

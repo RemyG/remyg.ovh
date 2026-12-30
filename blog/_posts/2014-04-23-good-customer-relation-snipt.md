@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: 'Good customer relation &#8211; Snipt'
 date: 2014-04-23T18:00:38+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - Gist
   - snippet
   - Snipt
+excerpt: "Why Snipt's approach to ending free accounts stood out as good customer service."
 ---
 
 Some time ago, I signed up on [Snipt](https://snipt.net/), a website that allows you to store [snippets](https://en.wikipedia.org/wiki/Snippet_(programming)). It was a free account, that I probably used once, to test the service (only because this was not something I needed).

@@ -1,12 +1,15 @@
 ---
+layout: rg-post
 title: Update Jekyll to version 1.0.2
 date: 2013-05-14T18:00:45+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - Jekyll
   - Ubuntu
+  - Linux
+excerpt: "The steps I followed to upgrade Jekyll from 0.12.1 to 1.0.2."
 ---
 
 Today, I've updated my version of Jekyll from 0.12.1 to 1.0.2. I'll detail the procedure I followed to do it. Most of the commands have to be ran as root.

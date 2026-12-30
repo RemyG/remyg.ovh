@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: ESP8266 Temperature Display
 date: 2018-05-01T10:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - IoT
   - domotics
 description: Build a temperature monitoring station, with an LCD display. Based on the ESP8266 board and the DS18B20 sensor.
+excerpt: "Building a temperature display with an ESP8266, a DS18B20 sensor and an I2C LCD."
 ---
 
 In this article, I'll explain how to make a temperature sensor and display, using an ESP8266 board, a DS18B20 temperature sensor and an I2C LCD display.

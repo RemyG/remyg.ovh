@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Playing with Redis
 date: 2017-09-24T20:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - redis
   - NoSQL
   - Docker
+excerpt: "Exploring Redis data structures and CLI commands, then running Redis in Docker."
 ---
 
 A couple of weeks ago, I went to a [Redis Meetup](https://www.meetup.com/Redis-Lille/events/242026831/) in Lille, presented by [François Cerbelle](https://fcerbell.github.io/). It motivated me to look a bit more into Redis.

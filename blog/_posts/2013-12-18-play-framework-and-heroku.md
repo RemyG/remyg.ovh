@@ -1,15 +1,17 @@
 ---
+layout: rg-post
 title: Play! Framework and Heroku
 date: 2013-12-18T18:00:29+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - Heroku
   - Java
   - Kanban
   - Play!
   - Trello
+excerpt: "Exploring the Play Framework and Heroku while building a Java Kanban application."
 deprecated: true
 ---
 

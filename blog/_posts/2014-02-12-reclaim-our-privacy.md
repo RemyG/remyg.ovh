@@ -1,13 +1,14 @@
 ---
+layout: rg-post
 title: Reclaim Our Privacy
 date: 2014-02-12T13:00:12+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - La Quadrature
-  - LQDN
   - privacy
+excerpt: "A video from La Quadrature du Net about reclaiming privacy and control over personal data."
 ---
 Thank you to [La Quadrature du Net](http://www.laquadrature.net/en/) for making this video explaining why we need to reclaim our privacy and control over our private data. As usual with them, the video is released under [CC BY-SA](http://creativecommons.org/licenses/by-sa/3.0/).
 

@@ -1,11 +1,13 @@
 ---
+layout: rg-post
 title: Learning Docker
 date: 2017-09-10T20:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - Docker
+excerpt: "An introduction to Docker images and containers, including basic build and management commands."
 ---
 
 ## What is Docker?

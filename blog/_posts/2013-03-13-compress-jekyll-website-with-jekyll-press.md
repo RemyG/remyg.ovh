@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Compress Jekyll website with jekyll-press
 date: 2013-03-13T18:00:50+00:00
 author: RemyG
-layout: rg-post
-categories: System
+categories:
+  - System
 tags:
   - Jekyll
   - jekyll-press
   - Ubuntu
+excerpt: "Installing and configuring jekyll-press to compress generated Jekyll files."
 ---
 
 To compress your output files (from the ```_site``` folder), you can use [jekyll-press](https://github.com/stereobooster/jekyll-press).

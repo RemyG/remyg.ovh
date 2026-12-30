@@ -1,14 +1,16 @@
 ---
+layout: rg-post
 title: My backup strategy
 date: 2014-08-25T10:00:13+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - backup
   - storage
   - rsync
   - SpiderOak
+excerpt: "My backup process for photos and documents using rsync, external drives and SpiderOak."
 ---
 
 I've been using multiple hard drives for around 15 years, since our 2nd familial computer. But it's always been a case of filling up a drive, then buying a new one to store new stuff on it, and so on.

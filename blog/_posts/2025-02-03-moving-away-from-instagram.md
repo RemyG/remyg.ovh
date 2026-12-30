@@ -2,7 +2,10 @@
 layout: rg-post
 title: "Moving away from Instagram"
 category: Social
-excerpt: My thoughts about social media, and more precisely, Instagram
+tags:
+  - social media
+  - privacy
+excerpt: "Why I'm considering moving from Instagram to Pixelfed and spending less time on centralized social media."
 ---
 
 I've always had a love-meh-hate relationship with social media. I remember when I opened a Facebook account for the first time, in 2008. I was very reluctant at the time, not seeing the point in this new fad. Why should I create an account on a new platform, when I already had a Messenger account, and had all the social activity I could ask for on phpBB forums, or (this will shock you), IRL. But I finally succumbed to peer pressure, and started the long descent into the darkness of "modern" social media.

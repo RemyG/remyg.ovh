@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Public domain and World Wide Web
 date: 2014-04-30T14:00:24+00:00
 author: RemyG
-layout: rg-post
-categories: Copyright
+categories:
+  - Copyright
 tags:
   - CERN
   - public domain
   - World Wide Web
+excerpt: "CERN's release of the World Wide Web as an example of the value of the public domain."
 ---
 *Quick follow-up of my post on the [creation of a non-free public domain]({{ site.baseurl }}{% link blog/_posts/2014-04-28-in-france-we-dont-have-oil-but-we-sure-have-bad-ideas.md %}).*
 

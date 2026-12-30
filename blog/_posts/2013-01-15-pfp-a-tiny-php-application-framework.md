@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: 'PFP - A tiny PHP application framework'
 date: 2013-01-15T18:00:58+00:00
 author: RemyG
-layout: rg-post
-categories: Project
+categories:
+  - Project
 tags:
   - framework
   - PHP
+excerpt: "Introducing PFP, a lightweight PHP application skeleton adapted from the PIP framework."
 ---
 
 In my free time, I often work on small personal PHP projects. This allows me to keep in touch with the new technologies, frameworks,... For instance, I've recently started using Bootstrap to create well presented web-applications.

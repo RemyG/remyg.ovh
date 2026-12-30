@@ -4,10 +4,10 @@ title: "Setting up a fixed IP in a Debian VM"
 category: "Ops"
 tags:
   - Homelab
-  - Note
   - Debian
+  - Linux
   - Proxmox
-excerpt: "How to set a fixed IP on a Debian VM in Proxmox"
+excerpt: "Configuring a static IP address with Netplan on a Debian virtual machine in Proxmox."
 info: "Homelab note"
 ---
 

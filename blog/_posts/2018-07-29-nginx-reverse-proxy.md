@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: NGINX Reverse Proxy
 date: 2018-07-29T10:00:0+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - Docker
-  - nginx
+  - Nginx
 description: Install and configure a Dockerized NGINX reverse proxy on a RaspberryPi.
+excerpt: "Setting up an NGINX reverse proxy in Docker to route home services and provide HTTPS."
 ---
 
 My home server setup is composed of several Raspberry Pi, where I host different web applications (this blog, an RSS reader, some home IOT apps...). I've decided to setup a front gateway, that proxies the request to the right server:

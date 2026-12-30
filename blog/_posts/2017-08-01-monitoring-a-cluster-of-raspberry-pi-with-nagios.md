@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Monitoring a cluster of Raspberry Pi with Nagios
 date: 2017-08-01T23:00:55+00:00
 author: RemyG
-layout: rg-post
-categories: Ops
+categories:
+  - Ops
 tags:
   - cluster
-  - nagios
-  - raspberry
+  - Nagios
+  - Raspberry Pi
+excerpt: "Monitoring a Raspberry Pi cluster with Nagios and NRPE checks."
 ---
 In this post, I'll describe how I've set up the monitoring of my micro-cluster of Raspberry Pi with Nagios.
 

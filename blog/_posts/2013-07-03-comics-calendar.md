@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: Comics Calendar
 date: 2013-07-03T18:00:27+00:00
 author: RemyG
-layout: rg-post
-categories: Project
+categories:
+  - Project
 tags:
   - calendar
   - comics
   - PHP
+excerpt: "Introducing Comics Calendar, a self-hosted calendar for tracking comic book releases."
 ---
 
 I'm an avid comic books reader, mostly from the Marvel franchise (X-Men, Spider-Man, Avengers...), and some DC too (Batman, Superman...). But every series has its own monthly release date, which makes difficult to follow what the current issue is for a series.

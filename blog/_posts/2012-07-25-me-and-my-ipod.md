@@ -1,9 +1,10 @@
 ---
+layout: rg-post
 title: Me and my iPod
 date: 2012-07-25T18:00:30+00:00
 author: RemyG
-layout: rg-post
-categories: Other
+categories:
+  - Other
 tags:
   - Amarok
   - Clementine
@@ -12,6 +13,7 @@ tags:
   - Rhythmbox
   - Ubuntu
   - YamiPod
+excerpt: "The frustrations of managing an older iPod on Ubuntu without relying on iTunes."
 ---
 
 Since a few years, I'm definitely against any Apple product, because of their software restrictions, and the general politic of the company.

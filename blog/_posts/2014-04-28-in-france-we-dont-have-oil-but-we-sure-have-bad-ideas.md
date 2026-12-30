@@ -1,13 +1,15 @@
 ---
+layout: rg-post
 title: 'In France, we don&#8217;t have oil, but we sure have bad ideas'
 date: 2014-04-28T18:00:22+00:00
 author: RemyG
-layout: rg-post
-categories: Copyright
+categories:
+  - Copyright
 tags:
   - Adami
   - copyright
   - public domain
+excerpt: "A critique of a proposal to charge for the use of public-domain works in France."
 ---
 
 Like in many other countries in the world, the French government and lobbies have no respect for free stuff. One of the most obvious examples is their war against piracy (not real-life-ARRGHH piracy, but movies-and-games-torrent-downloading piracy), which may have some logical points (which I don't agree with, but that's a different issue).

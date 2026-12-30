@@ -1,12 +1,14 @@
 ---
+layout: rg-post
 title: Reset a Heroku database
 date: 2013-12-11T18:00:31+00:00
 author: RemyG
-layout: rg-post
-categories: Development
+categories:
+  - Development
 tags:
   - database
   - Heroku
+excerpt: "Resetting a Heroku database after application data conflicts with a new schema."
 ---
 I'm currently developing a Play! application, and I use [Heroku](https://www.heroku.com) to deploy and test it.
 
