@@ -1,5 +1,5 @@
 <div id="top-nav">
-  <nav id="top-nav-links">
+  <nav id="top-nav-links" aria-label="Top">
     {% if site.sidebar_home_link %}
     <a class="home-link" {% if page.url=='/' or page.url=='/index.html' %}aria-current="page" {% endif %}
       href="{{ '/' | relative_url }}">Home</a>

@@ -9,7 +9,7 @@ sitemap:
 ---
 
 <div id="hcard-remy-gardette" class="vcard h-card about">
-<img src="/assets/img//profile-full.webp" alt="photo of " class="about-photo photo u-photo author-picture"/>
+  <img src="/assets/img/profile-full.webp" alt="Photo of Rémy Gardette" class="about-photo photo u-photo author-picture">
   <h2>Who am I?</h2>
   
 
@@ -30,7 +30,5 @@ sitemap:
     <li>Telegram: @RemyGardette</li>
   </ul>
  <h2>Want to help?</h2>
-<a href='https://ko-fi.com/H2H8VHJI' target='_blank'>
-  <img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi6.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' class="no-align"/>
-</a>
+  {% include ko-fi.html %}
 </div>
