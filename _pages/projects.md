@@ -13,7 +13,7 @@ sitemap:
 	<div class="project-cards">
 		{% for project in site.data.projects %}
 		<a class="project-card" href="{{project.url}}">
-			<h2><i class="fas fa-{{project.icon}}"></i> {{ project.name }}</h2>
+			<h2><span class="svg-icon" aria-hidden="true">{% include icons/{{project.icon}}.svg %}</span> {{ project.name }}</h2>
 			<p>{{ project.description }}</p>
 			<p class="tags">{{ project.category }} - {{ project.tags | join: " | " }}</p>
 		</a>

@@ -1,7 +1,7 @@
 <nav id="sidebar-icon-links" aria-label="Site tools">
 
   <a id="subscribe-link" class="icon" title="Subscribe" aria-label="Subscribe" href="{{ site.baseurl }}/feed.xml">
-    <i class="fas fa-rss"></i>
+    <span class="svg-icon" aria-hidden="true">{% include icons/rss.svg %}</span>
   </a>
 
   {% comment %}
@@ -20,19 +20,19 @@
   {% if tags_page %}
   <a id="tags-link" class="icon{% if page.url == '/tags' %} active{% endif %}" title="Tags" aria-label="Tags"
     href="{{ site.baseurl }}{{ tags_page.url }}">
-    <i class="fas fa-tags"></i>
+    <span class="svg-icon" aria-hidden="true">{% include icons/tags.svg %}</span>
   </a>
   {% endif %}
 
   {% if search_page %}
   <a id="search-link" class="icon{% if page.url == '/search' %} active{% endif %}" title="Search" aria-label="Search"
     href="{{ site.baseurl }}{{ search_page.url }}">
-    <i class="fas fa-search"></i>
+    <span class="svg-icon" aria-hidden="true">{% include icons/magnifying-glass.svg %}</span>
   </a>
   {% endif %}
 
   <a id="sitemap-link" class="icon" title="Sitemap" aria-label="Sitemap" href="{{ site.baseurl }}/sitemap.xml">
-    <i class="fas fa-sitemap"></i>
+    <span class="svg-icon" aria-hidden="true">{% include icons/sitemap.svg %}</span>
   </a>
 
 </nav>

@@ -9,7 +9,7 @@ sitemap:
 ---
 
 <div id="hcard-remy-gardette" class="vcard h-card about">
-  <img src="/assets/img/profile-full.webp" alt="Photo of Rémy Gardette" class="about-photo photo u-photo author-picture">
+  <img src="/assets/img/profile-full.webp" alt="Photo of Rémy Gardette" width="200" height="200" class="about-photo photo u-photo author-picture">
   <h2>Who am I?</h2>
   
 

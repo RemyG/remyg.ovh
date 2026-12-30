@@ -1,12 +1,4 @@
-<!-- Additional head bits without overriding original head -->
-{% for item in page.js %}
-{% if item == 'jquery' %}
-<script src="https://code.jquery.com/jquery-3.3.1.min.js"
-  integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
-{% endif %}
-{% endfor %}
-
-<script defer src="https://kit.fontawesome.com/00ab30e432.js" crossorigin="anonymous"></script>
+<!-- <script defer src="https://kit.fontawesome.com/00ab30e432.js" crossorigin="anonymous"></script> -->
 
 <link rel="canonical" href="{{ page.url | prepend: site.url }}">
 

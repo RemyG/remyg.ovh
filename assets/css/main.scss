@@ -33,6 +33,15 @@
 
 // Shared elements
 
+.svg-icon svg { width: 1em; height: 1em; vertical-align: -0.125em; }
+.svg-icon path { fill: currentColor; }
+#sidebar #social-icons a.icon:hover,
+#sidebar #social-icons a.icon:focus-visible,
+#sidebar #sidebar-icon-links a.icon:hover,
+#sidebar #sidebar-icon-links a.icon:focus-visible {
+  color: #869dba;
+}
+
 a.ko-fi > img {
   height: 36px;
   border: 0;
@@ -42,24 +51,29 @@ a.ko-fi > img {
   padding: 30px 0;
 }
 
-#sidebar-icon-links {
-  margin-top: 0;
-
-  i {
-    font-size: 1.1rem;
+#social-icons {
+  a {
+    padding: 0 2px;
+    svg {
+      width: 1em;
+      height: 1em;
+    }
   }
 }
 
-#sidebar nav a:hover {
-  color: #869dba;
+#sidebar-icon-links {
+  margin-top: 0;
+  a {
+    padding: 0 2px;
+    svg {
+      width: 0.9em;
+      height: 0.9em;
+    }
+  }
 }
 
 #sidebar nav > .icon {
   margin: 0 0.3em;
-
-  &:hover {
-    color: #869dba;
-  }
 }
 
 img.no-align {
