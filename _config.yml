@@ -71,6 +71,7 @@ excerpt_separator: <!--more-->
 
 include: ["_pages","blog"]
 permalink: /blog/:year/:month/:day/:title/
+timezone: Europe/Paris
 
 version: 0.1
 
@@ -104,6 +105,12 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - public/
+  - Dockerfile
+  - docker-compose.yml
+  - Makefile
+  - README.md
+  - html-validation-report.txt
+  - htmlproofer-report.txt
 
 
 port: 4000

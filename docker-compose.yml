@@ -1,27 +1,27 @@
-version: '3'
+x-jekyll: &jekyll
+  image: remyg-jekyll:local
+  build: .
+  volumes:
+    - .:/srv/jekyll
+    - bundle:/usr/local/bundle
+    - ./public:/tmp/jekyll-output
+
 services:
   bundle:
-    build: .
-    command: bundle update
-    volumes:
-      - $PWD/vendor/bundle:/usr/local/bundle
-      - $PWD:/srv/jekyll
-    network_mode: host
+    <<: *jekyll
+    command: bundle install
 
   build:
-    build: .
-    command: jekyll build -d /tmp/jekyll-output
-    volumes:
-      - $PWD/vendor/bundle:/usr/local/bundle
-      - $PWD:/srv/jekyll
-      - $PWD/public:/tmp/jekyll-output
+    <<: *jekyll
+    command: bundle exec jekyll build -d /tmp/jekyll-output
+    environment:
+      JEKYLL_ENV: production
 
   serve:
-    build: .
-    command: jekyll serve --host 0.0.0.0 --draft -d /tmp/jekyll-output
-    volumes:
-      - $PWD/vendor/bundle:/usr/local/bundle
-      - $PWD:/srv/jekyll
-      - $PWD/public:/tmp/jekyll-output
+    <<: *jekyll
+    command: bundle exec jekyll serve --host 0.0.0.0 --drafts --force_polling -d /tmp/jekyll-output
     ports:
-      - 4000:4000
+      - "${JEKYLL_PORT:-4000}:4000"
+
+volumes:
+  bundle:

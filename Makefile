@@ -2,20 +2,22 @@
 #        Main targets
 # -----------------------------------------------------------------
 
+.PHONY: help bundle build serve logs clean html
+
 ## Show this help
 help:
 	@awk '/^#/{c=substr($$0,3);next}c&&/^[[:alpha:]][[:alnum:]_-]+:/{print substr($$1,1,index($$1,":")),c}1{c=0}' $(MAKEFILE_LIST) | column -s: -t
 
-## Run Jekyll bundle update
+## Install locked Ruby dependencies
 bundle:
-	docker compose up -d bundle
+	docker compose run --rm bundle
 
 ## Run Jekyll build
-build:
-	docker compose up -d build
+build: bundle
+	docker compose run --rm build
 
 ## Serve Jekyll
-serve:
+serve: bundle
 	docker compose up -d serve
 
 ## Follow logs of docker services

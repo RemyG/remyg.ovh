@@ -1,0 +1,9 @@
+.git
+.jekyll-cache
+.sass-cache
+_site
+public
+vendor
+.DS_Store
+html-validation-report.txt
+htmlproofer-report.txt
