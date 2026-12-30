@@ -10,7 +10,7 @@ permalink: "/pictures/"
 
 <a href="{{ picture.url }}" target="_blank">
 <div class="picture">
-<img src="{{ picture.src }}" alt="{{ picture.title }}">
+<img src="{{ picture.src }}" alt="{{ picture.title }}" loading="lazy" decoding="async">
 <div class="title">{{ picture.title }}</div>
 </div>
 </a>
