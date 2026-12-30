@@ -20,6 +20,7 @@ tagline: Software Engineer specialized in Java development
 email: contact@remyg.fr
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://remyg.fr" # the base hostname & protocol for your site, e.g. http://example.com
+description: "Rémy Gardette’s blog about software, self-hosting, Linux and homelab projects."
 
 social:
   github:
