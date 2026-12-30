@@ -3,7 +3,6 @@ layout: rg-page
 title: Projects
 sidebar_link: false
 permalink: "/projects/"
-css: [fontawesome]
 ---
 
 <div id="projects">
