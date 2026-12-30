@@ -25,3 +25,6 @@ logs:
 ## Cleanup containers and attached volumes
 clean:
 	docker compose down --volumes --remove-orphans
+
+html:
+	npx html-validate "_site/**/*.html" 2>&1 | tee html-validation-report.txt || true
