@@ -1,5 +1,4 @@
 .sass-cache
-Gemfile.lock
 vendor/
 _site/**
 html-validation-report.txt
