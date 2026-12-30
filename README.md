@@ -15,7 +15,7 @@ make clean  # stop containers and remove the Docker gem cache
 ```
 
 If port 4000 is in use, run `JEKYLL_PORT=4001 make serve` instead.
-The preview writes drafts to `public/`; run `make build` before publishing.
+The draft preview uses an isolated directory and does not change `public/`.
 
 `make bundle` installs the dependencies without building the site. Docker uses
 Ruby 3.4, as in CI, and stores its gems in a Docker volume. To intentionally

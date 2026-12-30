@@ -19,7 +19,7 @@ services:
 
   serve:
     <<: *jekyll
-    command: bundle exec jekyll serve --host 0.0.0.0 --drafts --force_polling -d /tmp/jekyll-output
+    command: bundle exec jekyll serve --host 0.0.0.0 --drafts --force_polling -d /tmp/jekyll-preview
     ports:
       - "${JEKYLL_PORT:-4000}:4000"
 
