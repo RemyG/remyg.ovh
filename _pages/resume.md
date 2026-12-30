@@ -3,6 +3,7 @@ layout: rg-page
 title: Resume
 sidebar_link: true
 permalink: "/resume/"
+aria_url: "/resume/"
 sitemap:
   lastmod: 2022-02-25
   changefreq: monthly
@@ -12,7 +13,11 @@ sitemap:
 
 ***
 
-**Senior Software Engineer** with 12+ years of work experience, specialized in **Java** back-end web, APIs and microservices development.
+**Senior Software Engineer** with 15+ years of experience in **Java** back-end development, currently working on monetization at BlaBlaCar, Europe's leading carpooling platform.
+
+At BlaBlaCar, I design and ship the mechanisms that let the platform monetize in new markets (service fees, subscriptions), and I worked on the driver-side ride publication flow (200k published trips / day). Before that, I built and migrated microservices ecosystems at Kiabi and Leroy Merlin (monolith to microservices, VMs to Kubernetes/GKE, REST APIs, performance optimization).
+
+I'm a former tech lead (teams of 5 to 8 developers) and I enjoy complex business rules, architecture migrations and helping teams grow, from mentoring junior developers to taking part in hiring.
 
 ***
 ## Education
@@ -27,11 +32,11 @@ Institut National des Sciences Appliquées, Lyon
 
 **Software Engineer**  
 BlaBlaCar, Paris (remote), FR  
-*Since 2022*  
+*Since 2023*  
 
 **Software Engineer**  
 Kiabi *(for SFEIR)*, Lille Area, FR  
-*2019 - 2022*  
+*2019 - 2023*  
 
 * Developed a range of new **microservices** to replace the existing ESB.
 * Integrated the new **marketplace** by building the interconnection with the provider Marjory.
@@ -64,7 +69,7 @@ SACEM *(for IBM CIC)*, Lille Area, FR
 
 **Tech Lead**  
 Airbus *(for IBM CIC)*, Lille Area, FR  
-*2017*
+*2014 - 2017*
 
 * Developed a web-based portal and mobile application used to dematerialize pilots logbooks and optimize the maintenance of aircrafts fleets.
 * Provided **support** for the team, and piloted technical decisions.

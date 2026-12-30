@@ -3,6 +3,7 @@ layout: rg-page
 title: CV
 sidebar_link: false
 permalink: "/cv/"
+aria_url: "/resume/"
 sitemap:
   lastmod: 2022-02-25
   changefreq: monthly
@@ -12,7 +13,11 @@ sitemap:
 
 ***
 
-**Ingénieur Logiciel Sénior** avec plus de 15 ans d'expérience professionnelle, spécialisé dans le développement web back-end, APIs et microservices en **Java**.
+**Ingénieur logiciel senior** avec plus de 15 ans d'expérience en développement back-end **Java**, actuellement chez BlaBlaCar sur la monétisation et la publication de trajets.
+
+Chez BlaBlaCar, je conçois et déploie les mécanismes qui permettent à la plateforme de se monétiser dans de nouveaux pays (frais de service, abonnements) et j'ai travaillé sur le parcours de publication côté conducteur (200k trajets publiés par jour). Auparavant, j'ai construit et migré des écosystèmes de microservices chez Kiabi et Leroy Merlin (monolithe vers microservices, VM vers Kubernetes/GKE, APIs REST, optimisation de performances).
+
+Ancien tech lead (équipes de 5 à 8 développeurs), j'apprécie les règles métier complexes, les migrations d'architecture et l'accompagnement des équipes, du mentorat des profils juniors au recrutement.
 
 ***
 ## Éducation
@@ -31,7 +36,7 @@ BlaBlaCar, Paris (remote), FR
 
 **Ingénieur Logiciel**  
 Kiabi *(pour SFEIR)*, Lille, FR  
-*2019 - 2022*
+*2019 - 2023*
 
 * Développé un ensemble de **microservices** pour remplacer l'ESB existant.
 * Intégré la nouvelle **marketplace** en mettant en place le raccordement au fournisseur de solution Marjory.
