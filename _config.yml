@@ -63,6 +63,7 @@ plugins:
   - jekyll-gist
   - jekyll-paginate-v2
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 sidebar_home_link:  true
 sidebar_link: true

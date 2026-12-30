@@ -12,6 +12,7 @@ group :jekyll_plugins do
    gem 'jekyll-paginate-v2', '~> 3.0'
    gem 'jekyll-sitemap', '~> 1.4'
    gem 'html-proofer', '~> 5.0', '>= 5.0.7'
+   gem 'jekyll-redirect-from'
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
